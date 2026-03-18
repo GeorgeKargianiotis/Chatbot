@@ -1,0 +1,20 @@
+intents:
+  - name: greeting
+    patterns:
+      - "(?i)^(hi|hello|hey|γεια|καλη(μέρα|σπέρα))\\b"
+    responses:
+      - "Γεια σου! Πώς μπορώ να βοηθήσω;"
+      - "Hello! Θες να μάθεις κάτι για chatbots;"
+
+  - name: what_is_chatbot
+    patterns:
+      - "(?i)what\\s+is\\s+a\\s+chatbot\\??"
+      - "(?i)τι\\s+είναι\\s+chatbot\\??"
+    responses:
+      - "Ένα chatbot είναι ένα σύστημα διαλόγου που αλληλεπιδρά με κανόνες ή/και μοντέλα NLP."
+
+fallback:
+  responses:
+    - "Δεν βρήκα κανόνα για αυτό. Δοκίμασε να ρωτήσεις αλλιώς ή χρησιμοποίησε keywords."
+
+
