@@ -1,20 +1,29 @@
+
+
 intents:
   - name: greeting
     patterns:
-      - "(?i)^(hi|hello|hey|γεια|καλη(μέρα|σπέρα))\\b"
+      - "(?i)\\b(hi|hello|hey|γεια|γειά|καλημερα|καλημέρα|καλησπερα|καλησπέρα)\\b"
     responses:
-      - "Γεια σου! Πώς μπορώ να βοηθήσω;"
-      - "Hello! Θες να μάθεις κάτι για chatbots;"
+      - "Γεια σου! Τι θα ήθελες να μάθεις για τα chatbots;"
+      - "Χαίρε! Ρώτα με ό,τι θέλεις για chatbots 🙂"
 
   - name: what_is_chatbot
     patterns:
-      - "(?i)what\\s+is\\s+a\\s+chatbot\\??"
-      - "(?i)τι\\s+είναι\\s+chatbot\\??"
+      - "(?i)τι.*chatbot"
+      - "(?i)what.*chatbot"
     responses:
-      - "Ένα chatbot είναι ένα σύστημα διαλόγου που αλληλεπιδρά με κανόνες ή/και μοντέλα NLP."
+      - "Ένα chatbot είναι ένα πρόγραμμα που συνομιλεί με ανθρώπους, είτε με κανόνες είτε με τεχνητή νοημοσύνη."
+
+  - name: first_chatbot
+    patterns:
+      - "(?i)πρωτο.*chatbot"
+      - "(?i)πότε.*chatbot"
+      - "(?i)first.*chatbot"
+    responses:
+      - "Το πρώτο chatbot θεωρείται το ELIZA, που δημιουργήθηκε το 1966 από τον Joseph Weizenbaum."
 
 fallback:
   responses:
-    - "Δεν βρήκα κανόνα για αυτό. Δοκίμασε να ρωτήσεις αλλιώς ή χρησιμοποίησε keywords."
-
-
+    - "Δεν είμαι σίγουρος ότι κατάλαβα 🤔 Μπορείς να το πεις αλλιώς;"
+    - "Χμμ… δοκίμασε να με ρωτήσεις κάτι για chatbots 🙂"
